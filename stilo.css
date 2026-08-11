@@ -1,0 +1,65 @@
+.cabecera{
+    background-color: rgb(126, 117, 117);
+    padding: 5px;
+    margin: 4px;
+    height: 120px;
+    
+}
+.foto{
+    
+    width: 240px;
+    position: relative;
+    height: 130px;
+    margin-top: 4px;
+    margin-left: 20px;
+    
+}
+.nombre{
+    
+    width: 420px;
+    position: relative;
+    margin-left: 390px;
+    margin-top: -104px;
+    height: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+.caja1{
+    background-color:rgb(126, 117, 117) ;
+    height: 80px;
+    width: 300px;
+    position: relative;
+    margin-left: 4px;
+    margin-top: -4px;
+    border-radius: 0px 0px 62px 62px;
+
+    z-index: 10;
+}
+.nav{
+    background-color: rgb(218, 211, 198);
+    width: 301px;
+    height: 400px;
+    position: relative;
+    margin-top: -62px;
+    margin-left: 3px;
+    
+}
+.navar{
+    background-color: rgba(206, 201, 201, 0.278);
+    width: 942px;
+    position: relative;
+    margin-left: 304px;
+    margin-top: -418px;
+    height: 418px;
+}
+.materia{
+    list-style-type: none;
+}
+.c1{
+    position: relative;
+    margin-left: -28px;
+}
+.c2{
+    position: relative;
+    margin-left: 12px;
+}
